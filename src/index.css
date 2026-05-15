@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* WebGazer injects video/canvas elements — hide and defuse them all */
+[id^="webgazer"],
+[id*="webgazer"] {
+  display: none !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
